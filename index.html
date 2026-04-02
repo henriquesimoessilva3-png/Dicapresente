@@ -7,291 +7,223 @@
 <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Baloo+2:wght@700;800&display=swap" rel="stylesheet">
 <style>
   :root {
-    --rosa:       #f9a8d4;
-    --rosa-bg:    #fff0f7;
-    --rosa-dark:  #be185d;
-    --rosa-btn:   #ec4899;
-    --amarelo:    #fde68a;
-    --amarelo-bg: #fffbeb;
+    --rosa:        #f9a8d4;
+    --rosa-bg:     #fff0f7;
+    --rosa-dark:   #be185d;
+    --amarelo:     #fde68a;
+    --amarelo-bg:  #fffbeb;
     --amarelo-dark:#92400e;
-    --amarelo-btn:#d97706;
-    --verde:      #6ee7b7;
-    --verde-bg:   #f0fdf4;
-    --verde-dark: #065f46;
-    --verde-btn:  #059669;
-    --azul:       #93c5fd;
-    --azul-bg:    #eff6ff;
-    --azul-dark:  #1e3a8a;
-    --azul-btn:   #2563eb;
-    --white: #ffffff;
-    --text: #1f2937;
-    --text-light: #6b7280;
-    --border: #e5e7eb;
+    --verde:       #6ee7b7;
+    --verde-bg:    #f0fdf4;
+    --verde-dark:  #065f46;
+    --azul:        #93c5fd;
+    --azul-bg:     #eff6ff;
+    --azul-dark:   #1e3a8a;
+    --text:        #1f2937;
+    --text-light:  #6b7280;
+    --border:      #e5e7eb;
   }
-
   * { margin:0; padding:0; box-sizing:border-box; }
+  html { font-size:13px; }
+
   body { font-family:'Nunito',sans-serif; background:#f8fafc; color:var(--text); }
 
-  /* HEADER */
   header {
-    background: linear-gradient(135deg, #6d28d9 0%, #9333ea 100%);
-    padding: 14px 28px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    box-shadow: 0 4px 16px rgba(109,40,217,0.3);
+    background:linear-gradient(135deg,#6d28d9 0%,#9333ea 100%);
+    padding:7px 20px; display:flex; align-items:center; justify-content:space-between;
   }
-  .logo {
-    font-family:'Baloo 2',cursive;
-    font-size:1.7rem;
-    font-weight:800;
-    color:white;
-    display:flex;
-    align-items:center;
-    gap:8px;
-  }
-  .tagline {
-    color:rgba(255,255,255,0.8);
-    font-size:0.82rem;
-    font-weight:600;
-  }
-  .header-note {
-    color:rgba(255,255,255,0.75);
-    font-size:0.75rem;
-    font-weight:600;
-    background:rgba(255,255,255,0.15);
-    padding:6px 12px;
-    border-radius:20px;
-  }
+  .logo { font-family:'Baloo 2',cursive; font-size:1.4rem; font-weight:800; color:white; display:flex; align-items:center; gap:6px; }
+  .tagline { color:rgba(255,255,255,0.8); font-size:0.8rem; font-weight:600; }
+  .header-note { color:rgba(255,255,255,0.75); font-size:0.75rem; font-weight:600; background:rgba(255,255,255,0.15); padding:4px 10px; border-radius:20px; }
 
-  /* MATRIX TABLE */
-  .matrix-wrap {
-    padding: 24px 20px 48px;
-    max-width: 1400px;
-    margin: 0 auto;
-  }
+  .matrix-wrap { padding:8px 10px 10px; width:100%; }
+  .matrix-intro { text-align:center; margin-bottom:6px; }
+  .matrix-intro h2 { font-family:'Baloo 2',cursive; font-size:1.05rem; color:#4c1d95; margin-bottom:1px; }
+  .matrix-intro p { color:var(--text-light); font-size:0.78rem; }
 
-  .matrix-intro {
-    text-align:center;
-    margin-bottom:20px;
-  }
-  .matrix-intro h2 {
-    font-family:'Baloo 2',cursive;
-    font-size:1.3rem;
-    color:#4c1d95;
-    margin-bottom:4px;
-  }
-  .matrix-intro p {
-    color:var(--text-light);
-    font-size:0.85rem;
-  }
+  .matrix-header { display:grid; grid-template-columns:82px 1fr 1fr; gap:6px; margin-bottom:6px; }
+  .price-header { background:white; border-radius:7px; padding:5px; text-align:center; font-weight:800; font-size:0.88rem; color:#4c1d95; border:2px solid #e9d5ff; }
 
-  /* PRICE HEADER */
-  .matrix-header {
-    display: grid;
-    grid-template-columns: 100px 1fr 1fr;
-    gap: 12px;
-    margin-bottom: 12px;
-    padding: 0 4px;
-  }
-  .price-header {
-    background:white;
-    border-radius:12px;
-    padding:10px;
-    text-align:center;
-    font-weight:800;
-    font-size:0.85rem;
-    color:#4c1d95;
-    border:2px solid #e9d5ff;
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    gap:5px;
-  }
+  .age-row { display:grid; grid-template-columns:82px 1fr 1fr; gap:6px; margin-bottom:6px; }
 
-  /* AGE ROW */
-  .age-row {
-    display:grid;
-    grid-template-columns:100px 1fr 1fr;
-    gap:12px;
-    margin-bottom:14px;
-  }
-
+  /* AGE LABEL — com botão de review */
   .age-label {
-    border-radius:14px;
-    display:flex;
-    flex-direction:column;
-    align-items:center;
-    justify-content:center;
-    padding:12px 6px;
-    font-weight:900;
-    font-size:0.8rem;
-    text-align:center;
-    border:2px solid;
-    gap:4px;
-    line-height:1.3;
+    border-radius:9px; display:flex; flex-direction:column; align-items:center; justify-content:center;
+    padding:6px 4px; font-weight:900; font-size:0.8rem; text-align:center; border:2px solid; gap:4px; line-height:1.2;
+    cursor:default;
   }
-  .age-label .age-emoji { font-size:1.6rem; }
+  .age-label .age-emoji { font-size:1.3rem; }
+  .age-label.rosa    { background:var(--rosa-bg);    border-color:var(--rosa);    color:var(--rosa-dark); }
+  .age-label.amarelo { background:var(--amarelo-bg); border-color:var(--amarelo); color:var(--amarelo-dark); }
+  .age-label.verde   { background:var(--verde-bg);   border-color:var(--verde);   color:var(--verde-dark); }
+  .age-label.azul    { background:var(--azul-bg);    border-color:var(--azul);    color:var(--azul-dark); }
 
-  .age-label.rosa  { background:var(--rosa-bg);    border-color:var(--rosa);    color:var(--rosa-dark); }
-  .age-label.amarelo{ background:var(--amarelo-bg); border-color:var(--amarelo); color:var(--amarelo-dark);}
-  .age-label.verde { background:var(--verde-bg);   border-color:var(--verde);   color:var(--verde-dark);}
-  .age-label.azul  { background:var(--azul-bg);    border-color:var(--azul);    color:var(--azul-dark); }
-
-  /* PRICE CELL */
-  .price-cell {
-    border-radius:14px;
-    padding:12px;
-    border:2px solid;
-    display:grid;
-    grid-template-columns:repeat(3,1fr);
-    gap:10px;
-  }
-  .price-cell.rosa   { background:var(--rosa-bg);    border-color:var(--rosa); }
-  .price-cell.amarelo{ background:var(--amarelo-bg); border-color:var(--amarelo);}
-  .price-cell.verde  { background:var(--verde-bg);   border-color:var(--verde); }
-  .price-cell.azul   { background:var(--azul-bg);    border-color:var(--azul); }
-
-  /* PRODUCT CARD */
-  .pcard {
-    background:white;
-    border-radius:10px;
-    padding:10px;
-    display:flex;
-    flex-direction:column;
-    box-shadow:0 1px 4px rgba(0,0,0,0.07);
-    transition:transform 0.15s, box-shadow 0.15s;
-  }
-  .pcard:hover {
-    transform:translateY(-2px);
-    box-shadow:0 6px 18px rgba(0,0,0,0.11);
-  }
-  .pcard-emoji {
-    font-size:1.8rem;
-    text-align:center;
-    margin-bottom:6px;
-  }
-  .pcard-name {
-    font-size:0.78rem;
-    font-weight:800;
-    color:var(--text);
-    line-height:1.3;
-    margin-bottom:4px;
-    flex:1;
-  }
-  .pcard-price {
-    font-size:0.95rem;
-    font-weight:900;
-    color:#6d28d9;
-    margin-bottom:2px;
-  }
-  .pcard-badge {
-    font-size:0.62rem;
-    font-weight:800;
-    color:#92400e;
-    background:#fef3c7;
-    padding:2px 5px;
-    border-radius:10px;
-    display:inline-block;
-    margin-bottom:6px;
-  }
-  .pcard-desc {
-    font-size:0.72rem;
-    color:var(--text-light);
-    line-height:1.4;
-    margin-bottom:8px;
-  }
-
-  /* DETALHES TOGGLE */
-  .pcard-matrix {
-    display:none;
-    font-size:0.7rem;
-    margin-bottom:8px;
-    border-radius:7px;
-    overflow:hidden;
-    border:1px solid var(--border);
-  }
-  .pcard-matrix.open { display:block; }
-  .mrow {
-    display:flex;
-    border-bottom:1px solid var(--border);
-  }
-  .mrow:last-child { border-bottom:none; }
-  .mcell-label {
-    background:#f9fafb;
-    font-weight:800;
-    color:var(--text-light);
-    padding:4px 6px;
-    flex:0 0 72px;
-    border-right:1px solid var(--border);
-    font-size:0.68rem;
+  .btn-review-age {
+    font-family:'Nunito',sans-serif;
+    font-size:0.6rem; font-weight:800;
+    border:none; border-radius:6px; padding:4px 6px;
+    cursor:pointer; margin-top:2px; line-height:1.2;
+    transition:opacity 0.15s;
     white-space:nowrap;
   }
-  .mcell-val {
-    padding:4px 6px;
-    color:var(--text);
-    font-size:0.68rem;
-    line-height:1.4;
-  }
+  .rosa    .btn-review-age { background:var(--rosa-dark); color:white; }
+  .amarelo .btn-review-age { background:var(--amarelo-dark); color:white; }
+  .verde   .btn-review-age { background:var(--verde-dark); color:white; }
+  .azul    .btn-review-age { background:var(--azul-dark); color:white; }
+  .btn-review-age:hover { opacity:0.82; }
 
-  .pcard-btns {
-    display:flex;
-    gap:5px;
-    margin-top:auto;
-  }
+  .price-cell { border-radius:9px; padding:6px; border:2px solid; display:grid; grid-template-columns:repeat(3,1fr); gap:6px; }
+  .price-cell.rosa    { background:var(--rosa-bg);    border-color:var(--rosa); }
+  .price-cell.amarelo { background:var(--amarelo-bg); border-color:var(--amarelo); }
+  .price-cell.verde   { background:var(--verde-bg);   border-color:var(--verde); }
+  .price-cell.azul    { background:var(--azul-bg);    border-color:var(--azul); }
+
+  /* CARD SIMPLES */
+  .pcard { background:white; border-radius:8px; padding:8px 8px 7px; display:flex; flex-direction:column; gap:3px; box-shadow:0 1px 3px rgba(0,0,0,0.07); transition:transform 0.15s,box-shadow 0.15s; }
+  .pcard:hover { transform:translateY(-2px); box-shadow:0 5px 14px rgba(0,0,0,0.1); }
+  .pcard-emoji { font-size:1.5rem; text-align:center; }
+  .pcard-name  { font-size:0.92rem; font-weight:800; color:var(--text); line-height:1.25; flex:1; }
+  .pcard-price { font-size:1.1rem; font-weight:900; color:#6d28d9; }
+  .pcard-badge { font-size:0.7rem; font-weight:800; color:#92400e; background:#fef3c7; padding:1px 5px; border-radius:8px; display:inline-block; }
+  .pcard-desc  { font-size:0.8rem; color:var(--text-light); line-height:1.4; }
   .btn-buy {
-    flex:1;
-    background:linear-gradient(135deg,#6d28d9,#9333ea);
-    color:white;
-    border:none;
-    border-radius:7px;
-    padding:7px 6px;
-    font-family:'Nunito',sans-serif;
-    font-size:0.72rem;
-    font-weight:800;
-    cursor:pointer;
-    text-decoration:none;
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    gap:3px;
-    transition:opacity 0.15s;
+    margin-top:5px; width:100%; background:linear-gradient(135deg,#6d28d9,#9333ea); color:white;
+    border:none; border-radius:6px; padding:6px 4px; font-family:'Nunito',sans-serif;
+    font-size:0.82rem; font-weight:800; cursor:pointer; text-decoration:none;
+    display:flex; align-items:center; justify-content:center; gap:3px; transition:opacity 0.15s;
   }
   .btn-buy:hover { opacity:0.88; }
-  .btn-det {
-    background:none;
-    border:1.5px solid var(--border);
-    border-radius:7px;
-    padding:6px 7px;
-    font-family:'Nunito',sans-serif;
-    font-size:0.68rem;
-    font-weight:800;
-    color:var(--text-light);
-    cursor:pointer;
-    transition:border-color 0.15s,color 0.15s;
-    white-space:nowrap;
-  }
-  .btn-det:hover { border-color:#6d28d9; color:#6d28d9; }
 
-  footer {
-    text-align:center;
-    padding:20px;
-    color:var(--text-light);
-    font-size:0.75rem;
-    border-top:1px solid var(--border);
-    background:white;
+  /* ===== MODAL DE REVIEW ===== */
+  .modal-overlay {
+    display:none; position:fixed; inset:0; background:rgba(0,0,0,0.5);
+    z-index:1000; align-items:center; justify-content:center; padding:16px;
   }
+  .modal-overlay.open { display:flex; }
+  .modal-box {
+    background:white; border-radius:16px; width:100%; max-width:860px;
+    max-height:88vh; overflow-y:auto; box-shadow:0 20px 60px rgba(0,0,0,0.25);
+  }
+  .modal-header {
+    position:sticky; top:0; background:linear-gradient(135deg,#6d28d9,#9333ea);
+    padding:12px 16px; border-radius:16px 16px 0 0; display:flex; align-items:center; justify-content:space-between; z-index:10;
+  }
+  .modal-title { font-family:'Baloo 2',cursive; font-size:1.15rem; font-weight:800; color:white; }
+  .modal-close { background:rgba(255,255,255,0.2); border:none; color:white; font-size:1.1rem; font-weight:800; border-radius:8px; padding:4px 10px; cursor:pointer; font-family:'Nunito',sans-serif; }
+  .modal-close:hover { background:rgba(255,255,255,0.35); }
+  .modal-body { padding:14px 16px 20px; }
 
-  @media(max-width:900px){
+  /* REVIEW ITEM */
+  .review-item { margin-bottom:20px; padding-bottom:20px; border-bottom:2px dashed var(--border); }
+  .review-item:last-child { border-bottom:none; margin-bottom:0; padding-bottom:0; }
+
+  .review-item-header { display:flex; align-items:center; gap:10px; margin-bottom:8px; }
+  .review-item-emoji { font-size:2rem; }
+  .review-item-info { flex:1; }
+  .review-item-name { font-size:1rem; font-weight:900; color:var(--text); line-height:1.2; }
+  .review-item-price { font-size:1.05rem; font-weight:900; color:#6d28d9; }
+  .review-item-badge { font-size:0.65rem; font-weight:800; color:#92400e; background:#fef3c7; padding:2px 7px; border-radius:10px; display:inline-block; margin-top:2px; }
+
+  .review-visao { font-size:0.82rem; color:var(--text); line-height:1.6; margin-bottom:10px; font-style:italic; background:#f9fafb; border-radius:8px; padding:8px 10px; border-left:3px solid #7c3aed; }
+
+  .review-ficha { border-radius:8px; border:1px solid var(--border); overflow:hidden; margin-bottom:10px; font-size:0.75rem; }
+  .ficha-titulo { background:#f3f0ff; color:#4c1d95; font-weight:800; font-size:0.72rem; text-transform:uppercase; letter-spacing:0.4px; padding:5px 10px; border-bottom:1px solid var(--border); }
+  .ficha-grid { display:grid; grid-template-columns:1fr 1fr; }
+  .ficha-row { display:flex; border-bottom:1px solid var(--border); }
+  .ficha-row:last-child { border-bottom:none; }
+  .ficha-row:nth-child(odd) { border-right:1px solid var(--border); }
+  .ficha-label { flex:0 0 46%; background:#fafafa; font-weight:800; color:var(--text-light); padding:5px 8px; border-right:1px solid var(--border); }
+  .ficha-val   { flex:1; padding:5px 8px; color:var(--text); font-weight:700; }
+
+  .review-pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-bottom:10px; }
+  .pros-box, .cons-box { border-radius:8px; padding:8px 10px; font-size:0.75rem; }
+  .pros-box { background:#f0fdf4; border:1px solid #a7f3d0; }
+  .cons-box { background:#fef2f2; border:1px solid #fecaca; }
+  .pros-title { font-weight:800; color:#065f46; font-size:0.7rem; text-transform:uppercase; margin-bottom:5px; }
+  .cons-title { font-weight:800; color:#991b1b; font-size:0.7rem; text-transform:uppercase; margin-bottom:5px; }
+  .pros-box li, .cons-box li { margin-left:14px; margin-bottom:3px; line-height:1.4; color:var(--text); }
+
+  .review-veredicto { background:linear-gradient(135deg,#f5f3ff,#ede9fe); border-radius:8px; padding:8px 12px; font-size:0.8rem; font-weight:700; color:#4c1d95; border-left:3px solid #7c3aed; line-height:1.5; margin-bottom:10px; }
+  .veredicto-label { font-size:0.65rem; text-transform:uppercase; letter-spacing:0.4px; font-weight:800; margin-bottom:2px; color:#7c3aed; }
+
+  .btn-buy-modal {
+    display:flex; align-items:center; justify-content:center; gap:5px;
+    width:100%; background:linear-gradient(135deg,#6d28d9,#9333ea); color:white;
+    border:none; border-radius:8px; padding:9px; font-family:'Nunito',sans-serif;
+    font-size:0.85rem; font-weight:800; cursor:pointer; text-decoration:none; transition:opacity 0.15s;
+  }
+  .btn-buy-modal:hover { opacity:0.88; }
+
+  footer { text-align:center; padding:8px; color:var(--text-light); font-size:0.72rem; border-top:1px solid var(--border); background:white; }
+
+  /* ===== MOBILE LAYOUT ===== */
+  .mobile-wrap { display:none; padding:10px 12px 24px; }
+
+  .mobile-age-section { margin-bottom:20px; }
+
+  .mobile-age-header {
+    display:flex; align-items:center; justify-content:space-between;
+    padding:10px 14px; border-radius:12px; border:2px solid; margin-bottom:10px;
+  }
+  .mobile-age-header.rosa    { background:var(--rosa-bg);    border-color:var(--rosa); }
+  .mobile-age-header.amarelo { background:var(--amarelo-bg); border-color:var(--amarelo); }
+  .mobile-age-header.verde   { background:var(--verde-bg);   border-color:var(--verde); }
+  .mobile-age-header.azul    { background:var(--azul-bg);    border-color:var(--azul); }
+
+  .mobile-age-left { display:flex; align-items:center; gap:10px; }
+  .mobile-age-emoji { font-size:2rem; }
+  .mobile-age-text { font-family:'Baloo 2',cursive; font-size:1.1rem; font-weight:800; }
+  .mobile-age-header.rosa    .mobile-age-text { color:var(--rosa-dark); }
+  .mobile-age-header.amarelo .mobile-age-text { color:var(--amarelo-dark); }
+  .mobile-age-header.verde   .mobile-age-text { color:var(--verde-dark); }
+  .mobile-age-header.azul    .mobile-age-text { color:var(--azul-dark); }
+
+  .btn-review-mobile {
+    font-family:'Nunito',sans-serif; font-size:0.72rem; font-weight:800;
+    border:none; border-radius:8px; padding:6px 10px; cursor:pointer; white-space:nowrap;
+  }
+  .rosa    .btn-review-mobile { background:var(--rosa-dark); color:white; }
+  .amarelo .btn-review-mobile { background:var(--amarelo-dark); color:white; }
+  .verde   .btn-review-mobile { background:var(--verde-dark); color:white; }
+  .azul    .btn-review-mobile { background:var(--azul-dark); color:white; }
+
+  .mobile-price-tabs { display:flex; gap:6px; margin-bottom:10px; }
+  .mobile-tab {
+    flex:1; padding:8px; border-radius:8px; font-family:'Nunito',sans-serif;
+    font-size:0.82rem; font-weight:800; cursor:pointer; text-align:center; border:2px solid #e9d5ff;
+    background:white; color:#4c1d95; transition:all 0.15s;
+  }
+  .mobile-tab.active { background:#6d28d9; color:white; border-color:#6d28d9; }
+
+  .mobile-cards { display:flex; flex-direction:column; gap:10px; }
+  .mobile-cards .mpcard { display:none; }
+  .mobile-cards .mpcard.visible { display:flex; }
+
+  .mpcard {
+    background:white; border-radius:12px; padding:14px;
+    flex-direction:row; align-items:flex-start; gap:12px;
+    box-shadow:0 2px 8px rgba(0,0,0,0.08); border:1px solid var(--border);
+  }
+  .mpcard-emoji { font-size:2.2rem; flex-shrink:0; }
+  .mpcard-body  { flex:1; }
+  .mpcard-name  { font-size:0.95rem; font-weight:800; color:var(--text); line-height:1.3; margin-bottom:4px; }
+  .mpcard-price { font-size:1.15rem; font-weight:900; color:#6d28d9; margin-bottom:3px; }
+  .mpcard-badge { font-size:0.68rem; font-weight:800; color:#92400e; background:#fef3c7; padding:2px 7px; border-radius:8px; display:inline-block; margin-bottom:5px; }
+  .mpcard-desc  { font-size:0.78rem; color:var(--text-light); line-height:1.45; margin-bottom:8px; }
+  .mpcard .btn-buy { margin-top:0; font-size:0.85rem; padding:9px; }
+
+  @media(max-width:700px){
+    .matrix-wrap  { display:none; }
+    .mobile-wrap  { display:block; }
+    .review-pros-cons { grid-template-columns:1fr; }
+  }
+  @media(min-width:701px) and (max-width:900px){
     .matrix-header { grid-template-columns:70px 1fr; }
     .matrix-header .price-header:last-child { display:none; }
     .age-row { grid-template-columns:70px 1fr; }
     .age-row .price-cell:last-child { display:none; }
     .price-cell { grid-template-columns:repeat(2,1fr); }
-  }
-  @media(max-width:560px){
-    .price-cell { grid-template-columns:1fr; }
-    .matrix-wrap { padding:12px 10px 40px; }
+    .review-pros-cons { grid-template-columns:1fr; }
   }
 </style>
 </head>
@@ -306,97 +238,288 @@
 </header>
 
 <div class="matrix-wrap">
-
   <div class="matrix-intro">
     <h2>🎯 Encontre o presente ideal em segundos</h2>
     <p>Escolha a faixa de idade e o valor — já separamos as melhores opções do Mercado Livre</p>
   </div>
-
-  <!-- CABEÇALHO DE PREÇO -->
   <div class="matrix-header">
     <div></div>
     <div class="price-header">💰 Até R$50</div>
     <div class="price-header">💰 Até R$120</div>
   </div>
-
-  <!-- LINHAS POR IDADE -->
   <div id="matrix-body"></div>
-
 </div>
 
-<footer>
-  Links de afiliado — ao comprar, recebemos uma pequena comissão sem custo adicional para você. 💜
-</footer>
+<!-- MOBILE LAYOUT -->
+<div class="mobile-wrap" id="mobile-wrap"></div>
+
+<!-- MODAL -->
+<div class="modal-overlay" id="modal-overlay" onclick="closeModal(event)">
+  <div class="modal-box" id="modal-box">
+    <div class="modal-header">
+      <div class="modal-title" id="modal-title"></div>
+      <button class="modal-close" onclick="closeModalDirect()">✕ fechar</button>
+    </div>
+    <div class="modal-body" id="modal-body"></div>
+  </div>
+</div>
+
+<footer>Links de afiliado — ao comprar, recebemos uma pequena comissão sem custo adicional para você. 💜</footer>
 
 <script>
 var ages = [
-  { key:'02',  label:'0–2\nanos',  emoji:'🍼', color:'rosa'    },
-  { key:'35',  label:'3–5\nanos',  emoji:'🎨', color:'amarelo' },
-  { key:'68',  label:'6–8\nanos',  emoji:'🔬', color:'verde'   },
-  { key:'912', label:'9–12\nanos', emoji:'🚀', color:'azul'    },
+  {key:'02',  label:'0–2\nanos',  emoji:'🍼', color:'rosa',    title:'Review Completo — 0 a 2 anos'},
+  {key:'35',  label:'3–5\nanos',  emoji:'🎨', color:'amarelo', title:'Review Completo — 3 a 5 anos'},
+  {key:'68',  label:'6–8\nanos',  emoji:'🔬', color:'verde',   title:'Review Completo — 6 a 8 anos'},
+  {key:'912', label:'9–12\nanos', emoji:'🚀', color:'azul',    title:'Review Completo — 9 a 12 anos'},
 ];
 
 var produtos = [
-  // 0-2 / 50
-  {age:'02',price:'50',e:'🦆',n:'Kit Chocalho Bebê Mordedor 8pcs',p:'R$ 32,99',d:'+1.000 vendidos, 4.9 ⭐. Kit com chocalhos, mordedores e argolas sensoriais.',faz:'Estimula sentidos, alivia dentição',nfaz:'Não para maiores de 2 anos',quem:'Bebês de 0 a 18 meses',l:'https://meli.la/1pcdyR1'},
-  {age:'02',price:'50',e:'🚲',n:'Bicicleta Equilíbrio sem Pedal',p:'R$ 49,90',d:'+5.000 vendidos, 4.7 ⭐. Perfeita para os primeiros passos sobre rodas.',faz:'Desenvolve equilíbrio e coordenação',nfaz:'Não tem pedal',quem:'Crianças de 1 a 3 anos',l:'https://meli.la/2ke4ajG'},
-  {age:'02',price:'50',e:'📚',n:'Livro Pano Bebê Texturas',p:'R$ 29,90',d:'Livro de pano com texturas e cores vibrantes. Estimula desenvolvimento sensorial.',faz:'Estimula visão, tato e cognição',nfaz:'Não é livro para leitura',quem:'Bebês de 0 a 24 meses',l:'https://meli.la/1pcdyR1'},
-  // 0-2 / 120
-  {age:'02',price:'120',e:'🌊',n:'Tapete Inflável Fundo do Mar',p:'R$ 89,90',d:'+3.000 vendidos, 4.8 ⭐. Frete grátis. Ideal para tummy time.',faz:'Fortalece pescoço, estimula visão',nfaz:'Requer supervisão de adulto',quem:'Bebês de 0 a 12 meses',l:'https://meli.la/2LUKH65'},
-  {age:'02',price:'120',e:'🎵',n:'Kit Musical Bebê Xilofone',p:'R$ 79,90',d:'Kit de instrumentos coloridos e seguros. Desenvolve coordenação e percepção musical.',faz:'Estimula ritmo e criatividade',nfaz:'Não para crianças acima de 3 anos',quem:'Bebês de 1 a 3 anos',l:'https://meli.la/2LUKH65'},
-  {age:'02',price:'120',e:'🧸',n:'Pelúcia Grande Macia Bebê',p:'R$ 69,90',d:'Pelúcia antialérgica super macia. Companheira perfeita para dormir.',faz:'Oferece conforto e estimula afeto',nfaz:'Lavar somente à mão',quem:'Bebês de 0 a 3 anos',l:'https://meli.la/2LUKH65'},
-  // 3-5 / 50
-  {age:'35',price:'50',e:'🎨',n:'Massinha Play-Doh Macarrão Mágico',p:'R$ 42,90',d:'+1.000 vendidos, 4.9 ⭐. Play-Doh original Hasbro com máquina de macarrão.',faz:'Estimula criatividade e coordenação',nfaz:'Não para menores de 2 anos',quem:'Crianças de 3 a 6 anos',l:'https://meli.la/17WzUTB'},
-  {age:'35',price:'50',e:'🏗️',n:'Jogo Caiu Perdeu (Jenga)',p:'R$ 38,90',d:'Jogo clássico de equilíbrio e estratégia. Divertido para toda a família!',faz:'Desenvolve atenção e estratégia',nfaz:'Não recomendado abaixo de 3 anos',quem:'3 anos em diante + adultos',l:'https://meli.la/2HfXGUj'},
-  {age:'35',price:'50',e:'🐒',n:'Jogo Pula Macaco Estrela',p:'R$ 44,90',d:'Clássico da Estrela. Macacos pulam da árvore! Horas de diversão garantidas.',faz:'Desenvolve reflexo e atenção',nfaz:'Não é eletrônico',quem:'Crianças de 3 a 8 anos',l:'https://meli.la/1S8jr2E'},
-  // 3-5 / 120
-  {age:'35',price:'120',e:'👩‍🍳',n:'Cozinha Baby Chef 47 pcs',p:'R$ 89,90',d:'+2.000 vendidos, 4.8 ⭐. Cozinha completa com sons e luzes realistas.',faz:'Estimula faz-de-conta e criatividade',nfaz:'Somente brinquedo, não funcional',quem:'Crianças de 3 a 7 anos',l:'https://meli.la/2yXavTh'},
-  {age:'35',price:'120',e:'⛺',n:'Barraca Infantil Rosa',p:'R$ 79,90',d:'Barraca dobrável com túnel. Fácil de montar e guardar. Cantinho especial!',faz:'Estimula faz-de-conta e independência',nfaz:'Não para uso externo com chuva',quem:'Crianças de 3 a 8 anos',l:'https://meli.la/21KTTxD'},
-  {age:'35',price:'120',e:'🐾',n:'Skye Patrulha Canina',p:'R$ 69,90',d:'Boneca Skye com acessórios e fantasias. Ídolo das crianças!',faz:'Estimula imaginação e faz-de-conta',nfaz:'Sem sons ou bateria',quem:'Fãs de Patrulha Canina, 3 a 7 anos',l:'https://meli.la/2n9ZzDP'},
-  // 6-8 / 50
-  {age:'68',price:'50',e:'🧩',n:'Cubo Mágico Moyu Profissional',p:'R$ 34,90',d:'+5.000 vendidos. Rotação suave. Ótimo para iniciantes e intermediários.',faz:'Desenvolve raciocínio lógico',nfaz:'Manual não incluído (YouTube)',quem:'6 anos em diante',l:'https://meli.la/1ypsaSZ'},
-  {age:'68',price:'50',e:'🔬',n:'Kit Experimentos Científicos Vulcão',p:'R$ 47,90',d:'10+ experimentos: vulcão, slime, cristais. Estimula curiosidade científica.',faz:'Estimula ciência e criatividade',nfaz:'Alguns experimentos com supervisão',quem:'Crianças de 6 a 10 anos',l:'https://meli.la/1HnauvH'},
-  {age:'68',price:'50',e:'🦸',n:'Boneco Articulado de Ação',p:'R$ 44,90',d:'+27% comissão. Múltiplos pontos de movimento. Ideal para brincadeiras épicas.',faz:'Estimula imaginação e narrativa',nfaz:'Sem sons ou eletrônico',quem:'Crianças de 5 a 10 anos',l:'https://meli.la/1HnauvH'},
-  // 6-8 / 120
-  {age:'68',price:'120',e:'🧱',n:'LEGO Maleta da Criatividade 213pcs',p:'R$ 104,40',d:'+10.000 vendidos, 4.9 ⭐. 1° em Blocos. Presente infalível e clássico!',faz:'Desenvolve criatividade e raciocínio espacial',nfaz:'Construção livre, não é modelo específico',quem:'5 a 12 anos e adultos',l:'https://meli.la/2vNdy16'},
-  {age:'68',price:'120',e:'🎭',n:'Jogo Cara a Cara Estrela',p:'R$ 89,90',d:'+50.000 vendidos, 4.9 ⭐. Clássico jogo de adivinhação. Divertido para toda família.',faz:'Estimula observação e estratégia',nfaz:'Não é eletrônico',quem:'6 anos em diante + adultos',l:'https://meli.la/2vNdy16'},
-  {age:'68',price:'120',e:'🤖',n:'Kit Robótica Infantil STEM',p:'R$ 99,90',d:'Kit educativo com engrenagens e circuitos simples. Introduz conceitos STEM.',faz:'Desenvolve lógica e engenharia',nfaz:'Não requer programação',quem:'Crianças de 6 a 12 anos',l:'https://meli.la/2vNdy16'},
-  // 9-12 / 50
-  {age:'912',price:'50',e:'🧱',n:'Kit 100 Blocos Minecraft',p:'R$ 38,90',d:'+5.000 vendidos, 4.6 ⭐. 100 blocos estilo Minecraft. Febre absoluta!',faz:'Estimula criatividade e cenários do jogo',nfaz:'Não é produto oficial Mojang',quem:'Fãs de Minecraft, 7 a 12 anos',l:'https://meli.la/31EUgrw'},
-  {age:'912',price:'50',e:'🧸',n:'Stitch Urso Pelúcia 35cm',p:'R$ 38,90',d:'+5.000 vendidos, 4.8 ⭐. Pelúcia antialérgica 35cm super macia. Presente queridinho!',faz:'Presente afetivo e decoração',nfaz:'Não é produto oficial Disney',quem:'Fãs de Stitch de todas idades',l:'https://meli.la/33f3ank'},
-  {age:'912',price:'50',e:'🎲',n:'Cubo Mágico Profissional 3x3',p:'R$ 34,90',d:'Movimento ultra-suave para speedcubers. Ideal para aprender e evoluir.',faz:'Desenvolve raciocínio e memória',nfaz:'Manual não incluído (YouTube)',quem:'8 anos em diante',l:'https://meli.la/31EUgrw'},
-  // 9-12 / 120
-  {age:'912',price:'120',e:'🤖',n:'Brastoy Kit Robótica STEM',p:'R$ 78,80',d:'+1.000 vendidos, 5.0 ⭐. Kit para montar e programar robôs.',faz:'Ensina lógica e programação básica',nfaz:'Requer paciência para montagem',quem:'Crianças curiosas de 8 a 14 anos',l:'https://meli.la/1bqfSjV'},
-  {age:'912',price:'120',e:'🚗',n:'Colecionador Hot Wheels Pack',p:'R$ 109,99',d:'+1M vendas na linha! Pack com múltiplos carrinhos. Colecionador vai amar.',faz:'Estimula colecionismo e organização',nfaz:'Pista vendida separado',quem:'Fãs de carrinhos, 6 a 12 anos',l:'https://meli.la/2RVYtuE'},
-  {age:'912',price:'120',e:'📷',n:'Câmera Fotográfica Infantil Digital',p:'R$ 99,90',d:'Câmera resistente com filtros e molduras divertidas. Incentiva criatividade.',faz:'Estimula fotografia e autonomia',nfaz:'Não tem qualidade profissional',quem:'Crianças curiosas de 6 a 12 anos',l:'https://meli.la/1bqfSjV'},
+  {age:'02',price:'50', e:'🦆',n:'Kit Chocalho Bebê Mordedor 8pcs',p:'R$ 32,99',
+   desc:'+1.000 vendidos, 4.9 ⭐. Kit com chocalhos, mordedores e argolas sensoriais.',
+   visao:'Um dos kits mais vendidos na categoria bebê. Reúne 8 brinquedos sensoriais num só presente, oferecendo variedade de estímulos num preço muito acessível.',
+   ficha:[['Faixa etária ideal','0 a 18 meses'],['Joga sozinho?','Sim, c/ supervisão'],['Bateria?','Não'],['Material','Plástico atóxico e silicone']],
+   pros:['8 peças num kit = ótimo custo-benefício','Materiais atóxicos e seguros','Estimula audição, visão e tato'],
+   cons:['Cores podem variar do anunciado','Não é marca nacional conhecida'],
+   veredicto:'Presente certeiro para chás de bebê. Versátil, seguro e bem avaliado. Dificilmente erra.',l:'https://meli.la/1pcdyR1'},
+
+  {age:'02',price:'50', e:'🚲',n:'Bicicleta Equilíbrio sem Pedal',p:'R$ 49,90',
+   desc:'+5.000 vendidos, 4.7 ⭐. Perfeita para os primeiros passos sobre rodas.',
+   visao:'Bicicleta sem pedal para desenvolver equilíbrio antes de passar para a bicicleta convencional. Muito recomendada por pediatras e fisioterapeutas.',
+   ficha:[['Faixa etária ideal','1 a 3 anos'],['Joga sozinho?','Sim'],['Bateria?','Não'],['Material','Plástico resistente + metal']],
+   pros:['Desenvolve equilíbrio e coordenação','Fácil de usar desde 1 ano','Sem pedal = menos risco de queda'],
+   cons:['Não cresce com a criança','Uso externo exige piso liso'],
+   veredicto:'Presente diferente e prático. Foge dos brinquedos comuns e tem utilidade real no desenvolvimento motor.',l:'https://meli.la/2ke4ajG'},
+
+  {age:'02',price:'50', e:'📚',n:'Livro Pano Bebê Texturas',p:'R$ 29,90',
+   desc:'Livro de pano com texturas e cores vibrantes. Estimula desenvolvimento sensorial.',
+   visao:'Livro de pano com texturas variadas, espelho e chocalho embutido. Um dos brinquedos mais recomendados por pediatras para estimulação precoce.',
+   ficha:[['Faixa etária ideal','0 a 24 meses'],['Joga sozinho?','Sim'],['Bateria?','Não'],['Material','Tecido macio e lavável']],
+   pros:['Estimula todos os sentidos','Lavável na máquina','Seguro para recém-nascidos'],
+   cons:['Pode desgastar com uso intenso','Cores podem desbotar na lavagem'],
+   veredicto:'Presente clássico e sempre bem recebido. Barato, educativo e seguro. Ótimo para chás de bebê.',l:'https://meli.la/1pcdyR1'},
+
+  {age:'02',price:'120',e:'🌊',n:'Tapete Inflável Fundo do Mar',p:'R$ 89,90',
+   desc:'+3.000 vendidos, 4.8 ⭐. Ideal para tummy time. Frete grátis.',
+   visao:'Tapete inflável aquático muito usado por fonoaudiólogos e fisioterapeutas para estimular o desenvolvimento motor de bebês durante o tummy time.',
+   ficha:[['Faixa etária ideal','0 a 12 meses'],['Joga sozinho?','C/ supervisão'],['Bateria?','Não'],['Material','PVC sem BPA']],
+   pros:['Estimula tummy time de forma divertida','Visual atrativo com cores vibrantes','Frete grátis na maioria das regiões'],
+   cons:['Supervisão constante necessária','Pode vazar com uso frequente'],
+   veredicto:'Favorito das mães de bebês de 0 a 6 meses. Visual lindo e utilidade real no desenvolvimento.',l:'https://meli.la/2LUKH65'},
+
+  {age:'02',price:'120',e:'🎵',n:'Kit Musical Bebê Xilofone',p:'R$ 79,90',
+   desc:'Kit de instrumentos coloridos e seguros. Estimula ritmo e coordenação.',
+   visao:'Kit de instrumentos musicais coloridos para bebês: xilofone, tambor e percussão simples. Desenvolve o senso rítmico e a coordenação motora desde cedo.',
+   ficha:[['Faixa etária ideal','1 a 3 anos'],['Joga sozinho?','Sim'],['Bateria?','Não'],['Material','Plástico e madeira']],
+   pros:['Estimula ritmo e coordenação motora','Sem bateria = longa duração','Cores e sons chamam atenção'],
+   cons:['Barulhento — pode incomodar adultos','Algumas peças pequenas'],
+   veredicto:'Presente criativo e estimulante. Vai além dos brinquedos comuns e desperta o lado musical da criança.',l:'https://meli.la/2LUKH65'},
+
+  {age:'02',price:'120',e:'🧸',n:'Pelúcia Grande Macia Bebê',p:'R$ 69,90',
+   desc:'Pelúcia antialérgica 35cm super macia. Companheira perfeita para dormir.',
+   visao:'Pelúcia antialérgica de tamanho grande, companheira para dormir, brincar e se sentir seguro. Clássico que nunca sai de moda.',
+   ficha:[['Faixa etária ideal','0 a 3 anos'],['Joga sozinho?','Sim'],['Bateria?','Não'],['Material','Pelúcia antialérgica']],
+   pros:['Antialérgica e segura','Tamanho grande = mais conforto','Alta durabilidade'],
+   cons:['Lavar somente à mão','Pode acumular ácaros sem higienização'],
+   veredicto:'Presente afetivo e atemporário. Bebês adoram. Excelente escolha para quem não sabe o que dar.',l:'https://meli.la/2LUKH65'},
+
+  {age:'35',price:'50', e:'🎨',n:'Massinha Play-Doh Macarrão Mágico',p:'R$ 42,90',
+   desc:'+1.000 vendidos, 4.9 ⭐. Play-Doh original Hasbro com máquina de macarrão.',
+   visao:'Play-Doh original Hasbro — um dos brinquedos mais vendidos do Brasil para 3 a 5 anos. Estimula criatividade e coordenação motora fina.',
+   ficha:[['Faixa etária ideal','3 a 6 anos'],['Joga sozinho?','Sim'],['Bateria?','Não'],['Marca','Hasbro original — EUA']],
+   pros:['Marca original com qualidade comprovada','Estimula criatividade e motricidade fina','Boa quantidade de massa incluída'],
+   cons:['Resseca se não fechar bem','Pode manchar roupas e superfícies'],
+   veredicto:'Clássico absoluto. Qualquer criança de 3 a 6 anos vai adorar. Seguro, criativo e horas de diversão.',l:'https://meli.la/17WzUTB'},
+
+  {age:'35',price:'50', e:'🏗️',n:'Jogo Caiu Perdeu (Jenga)',p:'R$ 38,90',
+   desc:'Jogo clássico de equilíbrio e estratégia para toda a família.',
+   visao:'Versão brasileira do clássico Jenga. Jogo de equilíbrio e estratégia que desafia toda a família. Simples de aprender e viciante de jogar.',
+   ficha:[['Faixa etária ideal','3 anos em diante'],['Jogadores','2 ou mais'],['Bateria?','Não'],['Duração da partida','10 a 20 min']],
+   pros:['Família inteira joga junto','Desenvolve atenção e estratégia','Fácil de guardar e transportar'],
+   cons:['Peças podem lascar com uso intenso','Precisa de mesa plana'],
+   veredicto:'Presente que une gerações. Funciona em aniversários, Natal e qualquer ocasião. Diversão garantida.',l:'https://meli.la/2HfXGUj'},
+
+  {age:'35',price:'50', e:'🐒',n:'Jogo Pula Macaco Estrela',p:'R$ 44,90',
+   desc:'Clássico da Estrela. Macacos pulam da árvore! Horas de diversão.',
+   visao:'Jogo clássico da Estrela onde os macacos pulam de uma árvore. Desenvolve reflexo, atenção e competitividade saudável.',
+   ficha:[['Faixa etária ideal','3 a 8 anos'],['Jogadores','2 a 4'],['Bateria?','Não'],['Duração','15 a 30 min']],
+   pros:['Marca Estrela = qualidade nacional','Emocionante e gera gargalhadas','Fácil para crianças pequenas'],
+   cons:['Macacos pequenos podem ser perdidos','Pode repetir rápido para crianças mais velhas'],
+   veredicto:'Presente nostálgico e divertido. Funciona muito bem para aniversários de 3 a 8 anos. Sucesso garantido.',l:'https://meli.la/1S8jr2E'},
+
+  {age:'35',price:'120',e:'👩‍🍳',n:'Cozinha Baby Chef 47 pcs',p:'R$ 89,90',
+   desc:'+2.000 vendidos, 4.8 ⭐. Cozinha completa com sons e luzes realistas.',
+   visao:'Cozinha de brinquedo completa com 47 acessórios, sons e luzes realistas. Uma das mais vendidas do ML. Estimula o faz-de-conta e a autonomia.',
+   ficha:[['Faixa etária ideal','3 a 7 anos'],['Joga sozinho?','Sim'],['Bateria?','Sim (inclusa)'],['Número de peças','47 acessórios']],
+   pros:['47 peças = horas de brincadeira','Sons e luzes realistas','Estimula autonomia e criatividade'],
+   cons:['Ocupa bastante espaço','Bateria pode acabar rápido'],
+   veredicto:'Presente completo e impactante. Quando a criança abre a caixa, a reação é garantida.',l:'https://meli.la/2yXavTh'},
+
+  {age:'35',price:'120',e:'⛺',n:'Barraca Infantil Rosa',p:'R$ 79,90',
+   desc:'Barraca dobrável com túnel. Fácil de montar e guardar.',
+   visao:'Barraca infantil dobrável com túnel. Cria um cantinho especial para a criança dentro de casa. Fácil de montar, guardar e transportar.',
+   ficha:[['Faixa etária ideal','3 a 8 anos'],['Joga sozinho?','Sim'],['Bateria?','Não'],['Uso','Interno (não impermeável)']],
+   pros:['Estimula faz-de-conta e imaginação','Fácil de dobrar e guardar','Leve e portátil'],
+   cons:['Não é impermeável para uso externo','Teto baixo para adultos'],
+   veredicto:'Presente diferente que encanta. Cria um mundo próprio para a criança. Sucesso em festas de aniversário.',l:'https://meli.la/21KTTxD'},
+
+  {age:'35',price:'120',e:'🐾',n:'Skye Patrulha Canina',p:'R$ 69,90',
+   desc:'Boneca Skye com acessórios e fantasias. Ídolo das crianças!',
+   visao:'A Patrulha Canina é uma das franquias mais assistidas por crianças de 3 a 6 anos no Brasil. Presente certeiro para fãs da série.',
+   ficha:[['Faixa etária ideal','3 a 7 anos'],['Joga sozinho?','Sim'],['Bateria?','Não'],['Inclui','Boneca + acessórios']],
+   pros:['Personagem favorita de milhões de crianças','Sem bateria = durável','Desperta imaginação'],
+   cons:['Acessórios pequenos podem ser perdidos','Não é produto oficial Spin Master'],
+   veredicto:'Para fãs de Patrulha Canina, esse presente é garantia de alegria. Reconhecimento imediato da criança.',l:'https://meli.la/2n9ZzDP'},
+
+  {age:'68',price:'50', e:'🧩',n:'Cubo Mágico Moyu Profissional',p:'R$ 34,90',
+   desc:'+5.000 vendidos. Rotação suave. Ótimo para iniciantes.',
+   visao:'Cubo mágico da Moyu, referência no segmento. Desenvolve raciocínio lógico, memória e concentração. Funciona para iniciantes e intermediários.',
+   ficha:[['Faixa etária ideal','6 anos em diante'],['Joga sozinho?','Sim'],['Bateria?','Não'],['Nível','Iniciante a intermediário']],
+   pros:['Rotação suave — não trava','Desenvolve raciocínio e memória','Durabilidade ilimitada'],
+   cons:['Manual não incluso (tutoriais no YouTube)','Pode frustrar sem orientação'],
+   veredicto:'Presente inteligente e durável. Criança que resolve o cubo desenvolve autoconfiança e lógica real.',l:'https://meli.la/1ypsaSZ'},
+
+  {age:'68',price:'50', e:'🔬',n:'Kit Experimentos Científicos Vulcão',p:'R$ 47,90',
+   desc:'10+ experimentos: vulcão, slime, cristais. Curiosidade científica.',
+   visao:'Kit com mais de 10 experimentos: vulcão de bicarbonato, slime, cristais, nuvem de chuva. Estimula a curiosidade científica de forma lúdica e segura.',
+   ficha:[['Faixa etária ideal','6 a 10 anos'],['Supervisão?','Inicial'],['Bateria?','Não'],['Experimentos','10+']],
+   pros:['10+ experimentos = muitas horas','Estimula ciência de forma divertida','Ingredientes simples e seguros'],
+   cons:['Ingredientes se esgotam com o uso','Alguns experimentos precisam de supervisão'],
+   veredicto:'Presente que mistura diversão e aprendizado. Criança curiosa passa horas explorando. Excelente escolha.',l:'https://meli.la/1HnauvH'},
+
+  {age:'68',price:'50', e:'🦸',n:'Boneco Articulado de Ação',p:'R$ 44,90',
+   desc:'Múltiplos pontos de articulação. Ideal para brincadeiras épicas.',
+   visao:'Boneco articulado com múltiplos pontos de movimento. Estimula narrativas criativas e brincadeiras de aventura. Ótimo para fãs de super-heróis.',
+   ficha:[['Faixa etária ideal','5 a 10 anos'],['Joga sozinho?','Sim'],['Bateria?','Não'],['Comissão ML','27%']],
+   pros:['Alta articulação permite poses variadas','Durável e resistente','Estimula narrativa e imaginação'],
+   cons:['Não é franquia conhecida','Sem sons ou eletrônico'],
+   veredicto:'Presente simples e eficiente. Criança que gosta de aventura vai criar histórias por horas. Ótimo custo-benefício.',l:'https://meli.la/1HnauvH'},
+
+  {age:'68',price:'120',e:'🧱',n:'LEGO Maleta da Criatividade 213pcs',p:'R$ 104,40',
+   desc:'+10.000 vendidos, 4.9 ⭐. 1° em Blocos. Presente infalível.',
+   visao:'LEGO Classic original com 213 peças. O 1° mais vendido em Blocos no ML. Considerado por especialistas em educação como um dos melhores brinquedos de todos os tempos.',
+   ficha:[['Faixa etária ideal','5 a 12 anos'],['Joga sozinho?','Sim'],['Bateria?','Não'],['Marca','LEGO original']],
+   pros:['LEGO original = qualidade superior','Construção livre = criatividade infinita','Estimula raciocínio espacial e paciência'],
+   cons:['Peças pequenas — não para menores de 4 anos','Preço acima da média'],
+   veredicto:'O presente mais completo da faixa 6-8. Clássico, educativo e de alta qualidade. A criança vai usar por anos.',l:'https://meli.la/2vNdy16'},
+
+  {age:'68',price:'120',e:'🎭',n:'Jogo Cara a Cara Estrela',p:'R$ 89,90',
+   desc:'+50.000 vendidos, 4.9 ⭐. Clássico jogo de adivinhação.',
+   visao:'Clássico jogo de adivinhação da Estrela. Dois jogadores tentam adivinhar o personagem adversário fazendo perguntas de sim ou não. Desenvolve observação e comunicação.',
+   ficha:[['Faixa etária ideal','6 anos em diante'],['Jogadores','2'],['Bateria?','Não'],['Duração','15 a 30 min']],
+   pros:['Clássico reconhecido por gerações','Desenvolve comunicação e lógica','Fácil de aprender'],
+   cons:['Somente 2 jogadores simultâneos','Pode repetir para crianças mais velhas'],
+   veredicto:'Presente que atravessa gerações. Funciona muito bem em família. Compra segura com alto valor afetivo.',l:'https://meli.la/2vNdy16'},
+
+  {age:'68',price:'120',e:'🤖',n:'Kit Robótica Infantil STEM',p:'R$ 99,90',
+   desc:'Engrenagens e circuitos simples. Introduz conceitos STEM.',
+   visao:'Kit educativo de robótica com engrenagens e circuitos. Introduz conceitos de engenharia e física de forma lúdica, sem necessidade de programação.',
+   ficha:[['Faixa etária ideal','6 a 12 anos'],['Joga sozinho?','Sim'],['Programação?','Não'],['Nível','Iniciante']],
+   pros:['Ensina STEM de forma divertida','Sem programação — mais acessível','Alta durabilidade das peças'],
+   cons:['Requer paciência para montar','Bateria não inclusa em alguns modelos'],
+   veredicto:'Presente diferenciado para crianças curiosas. Estimula raciocínio técnico de forma lúdica.',l:'https://meli.la/2vNdy16'},
+
+  {age:'912',price:'50', e:'🧱',n:'Kit 100 Blocos Minecraft',p:'R$ 38,90',
+   desc:'+5.000 vendidos, 4.6 ⭐. 100 blocos estilo Minecraft. Febre absoluta!',
+   visao:'100 blocos estilo Minecraft para reproduzir cenários do game na vida real. Febre absoluta entre crianças e adolescentes fãs do game.',
+   ficha:[['Faixa etária ideal','7 a 12 anos'],['Joga sozinho?','Sim'],['Bateria?','Não'],['É oficial Mojang?','Não']],
+   pros:['Tema extremamente popular','100 peças para construções variadas','Sem bateria — durável'],
+   cons:['Não é produto oficial Mojang','Qualidade pode variar por lote'],
+   veredicto:'Para fã de Minecraft, acerta em cheio. Reconhecimento imediato e horas de brincadeira garantidas.',l:'https://meli.la/31EUgrw'},
+
+  {age:'912',price:'50', e:'🧸',n:'Stitch Urso Pelúcia 35cm',p:'R$ 38,90',
+   desc:'+5.000 vendidos, 4.8 ⭐. Pelúcia antialérgica super macia.',
+   visao:'Pelúcia do Stitch com 35cm, antialérgica. O Stitch é um dos personagens mais amados por crianças e adolescentes no mundo todo.',
+   ficha:[['Faixa etária ideal','5 anos em diante'],['Gênero','Neutro'],['Bateria?','Não'],['Tamanho','35cm']],
+   pros:['Personagem amado por todas as idades','Antialérgica e segura','Tamanho generoso para o preço'],
+   cons:['Não é produto oficial Disney','Lavagem somente à mão'],
+   veredicto:'Presente afetivo e certeiro. O Stitch é febre entre 7 e 15 anos. Quem recebe guarda por anos.',l:'https://meli.la/33f3ank'},
+
+  {age:'912',price:'50', e:'🎲',n:'Cubo Mágico Profissional 3x3',p:'R$ 34,90',
+   desc:'Movimento ultra-suave para speedcubers. Ideal para evoluir.',
+   visao:'Cubo mágico com movimento ultra-suave para quem quer aprender ou evoluir no speedcubing. Ideal para crianças e adolescentes que gostam de desafios intelectuais.',
+   ficha:[['Faixa etária ideal','8 anos em diante'],['Joga sozinho?','Sim'],['Bateria?','Não'],['Nível','Iniciante a avançado']],
+   pros:['Movimento ultra-suave','Desenvolve raciocínio e memória','Preço muito acessível'],
+   cons:['Pode frustrar sem guia de resolução','Não é marca premium'],
+   veredicto:'Presente inteligente e barato. Quem aprende a resolver o cubo ganha confiança e habilidade cognitiva real.',l:'https://meli.la/31EUgrw'},
+
+  {age:'912',price:'120',e:'🤖',n:'Brastoy Kit Robótica STEM',p:'R$ 78,80',
+   desc:'+1.000 vendidos, 5.0 ⭐. Kit para montar e programar robôs.',
+   visao:'Kit da Brastoy para montar e programar robôs. Nota máxima 5.0 no ML. Um dos presentes mais diferenciados — prepara a criança para o mundo da tecnologia.',
+   ficha:[['Faixa etária ideal','8 a 14 anos'],['Joga sozinho?','Sim'],['Bateria?','Sim (inclusa)'],['Marca','Brastoy — nacional']],
+   pros:['Nota máxima 5.0 no ML','Programação básica incluída','Marca nacional com suporte'],
+   cons:['Requer paciência para montagem','Pode ser básico para crianças avançadas'],
+   veredicto:'O presente mais diferenciado da faixa 9-12. Para crianças curiosas e tecnológicas, é o presente perfeito.',l:'https://meli.la/1bqfSjV'},
+
+  {age:'912',price:'120',e:'🚗',n:'Colecionador Hot Wheels Pack',p:'R$ 109,99',
+   desc:'+1M vendas na linha! Pack colecionador com múltiplos carrinhos.',
+   visao:'Pack colecionador Hot Wheels com múltiplos carrinhos exclusivos. A linha acumula mais de 1M de vendas. Para quem já coleciona ou quer começar.',
+   ficha:[['Faixa etária ideal','6 a 12 anos'],['Joga sozinho?','Sim'],['Bateria?','Não'],['Marca','Hot Wheels — Mattel']],
+   pros:['Marca premium Mattel reconhecida','Alta qualidade de acabamento','Ideal para expandir coleção'],
+   cons:['Pista vendida separado','Pode não incluir modelos específicos'],
+   veredicto:'Para fã de carrinhos, esse pack é sonho. Presente que cresce junto com a coleção da criança.',l:'https://meli.la/2RVYtuE'},
+
+  {age:'912',price:'120',e:'📷',n:'Câmera Fotográfica Infantil Digital',p:'R$ 99,90',
+   desc:'Câmera resistente com filtros e molduras divertidas. Estimula criatividade.',
+   visao:'Câmera digital resistente com filtros e molduras divertidas. Estimula criatividade, expressão artística e olhar fotográfico desde cedo.',
+   ficha:[['Faixa etária ideal','6 a 12 anos'],['Joga sozinho?','Sim'],['Bateria?','Sim (inclusa)'],['Resistente a quedas?','Sim']],
+   pros:['Resistente a quedas','Filtros e molduras divertidas','Estimula criatividade e autonomia'],
+   cons:['Qualidade inferior a câmeras adultas','Memória interna limitada'],
+   veredicto:'Presente diferente e marcante. Criança que ganha câmera própria desenvolve um novo olhar para o mundo.',l:'https://meli.la/1bqfSjV'},
 ];
 
-var idCounter = 0;
-
 function buildCard(p) {
-  var id = 'mx' + (idCounter++);
   return '<div class="pcard">' +
     '<div class="pcard-emoji">' + p.e + '</div>' +
     '<div class="pcard-name">' + p.n + '</div>' +
     '<div class="pcard-price">' + p.p + '</div>' +
     '<div class="pcard-badge">🔥 Mais vendido</div>' +
-    '<div class="pcard-desc">' + p.d + '</div>' +
-    '<div class="pcard-matrix" id="' + id + '">' +
-      '<div class="mrow"><div class="mcell-label">✅ Faz</div><div class="mcell-val">' + p.faz + '</div></div>' +
-      '<div class="mrow"><div class="mcell-label">❌ Não faz</div><div class="mcell-val">' + p.nfaz + '</div></div>' +
-      '<div class="mrow"><div class="mcell-label">👤 Para quem</div><div class="mcell-val">' + p.quem + '</div></div>' +
-    '</div>' +
-    '<div class="pcard-btns">' +
-      '<a class="btn-buy" href="' + p.l + '" target="_blank" rel="noopener">Comprar agora ↗</a>' +
-      '<button class="btn-det" onclick="toggleDet(\'' + id + '\',this)">+ ver</button>' +
-    '</div>' +
+    '<div class="pcard-desc">' + p.desc + '</div>' +
+    '<a class="btn-buy" href="' + p.l + '" target="_blank" rel="noopener">Comprar agora ↗</a>' +
   '</div>';
 }
 
-function toggleDet(id, btn) {
-  var el = document.getElementById(id);
-  el.classList.toggle('open');
-  btn.textContent = el.classList.contains('open') ? '− ocultar' : '+ ver';
+function buildReviewModal(ageKey, title) {
+  var list = produtos.filter(function(p){ return p.age === ageKey; });
+  var html = '';
+  list.forEach(function(p) {
+    var fichaRows = p.ficha.map(function(r){
+      return '<div class="ficha-row"><div class="ficha-label">'+r[0]+'</div><div class="ficha-val">'+r[1]+'</div></div>';
+    }).join('');
+    var pros = p.pros.map(function(i){ return '<li>'+i+'</li>'; }).join('');
+    var cons = p.cons.map(function(i){ return '<li>'+i+'</li>'; }).join('');
+
+    html += '<div class="review-item">' +
+      '<div class="review-item-header">' +
+        '<div class="review-item-emoji">' + p.e + '</div>' +
+        '<div class="review-item-info">' +
+          '<div class="review-item-name">' + p.n + '</div>' +
+          '<div class="review-item-price">' + p.p + '</div>' +
+          '<span class="review-item-badge">🔥 Mais vendido</span>' +
+        '</div>' +
+      '</div>' +
+      '<div class="review-visao">' + p.visao + '</div>' +
+      '<div class="review-ficha"><div class="ficha-titulo">📋 Ficha Rápida</div>' + fichaRows + '</div>' +
+      '<div class="review-pros-cons">' +
+        '<div class="pros-box"><div class="pros-title">✅ Vantagens</div><ul>' + pros + '</ul></div>' +
+        '<div class="cons-box"><div class="cons-title">✗ Desvantagens</div><ul>' + cons + '</ul></div>' +
+      '</div>' +
+      '<div class="review-veredicto"><div class="veredicto-label">🎯 Veredicto</div>' + p.veredicto + '</div>' +
+      '<a class="btn-buy-modal" href="' + p.l + '" target="_blank" rel="noopener">Comprar agora ↗</a>' +
+    '</div>';
+  });
+
+  document.getElementById('modal-title').textContent = title;
+  document.getElementById('modal-body').innerHTML = html;
+  document.getElementById('modal-overlay').classList.add('open');
+  document.getElementById('modal-box').scrollTop = 0;
+}
+
+function closeModal(e) {
+  if (e.target === document.getElementById('modal-overlay')) closeModalDirect();
+}
+function closeModalDirect() {
+  document.getElementById('modal-overlay').classList.remove('open');
 }
 
 function buildMatrix() {
@@ -405,16 +528,83 @@ function buildMatrix() {
   ages.forEach(function(age) {
     var p50  = produtos.filter(function(p){ return p.age===age.key && p.price==='50'; });
     var p120 = produtos.filter(function(p){ return p.age===age.key && p.price==='120'; });
+    var titleEsc = age.title.replace(/'/g,"\\'");
     html += '<div class="age-row">';
-    html += '<div class="age-label ' + age.color + '"><span class="age-emoji">' + age.emoji + '</span>' + age.label.replace('\n','<br>') + '</div>';
-    html += '<div class="price-cell ' + age.color + '">' + p50.map(buildCard).join('') + '</div>';
-    html += '<div class="price-cell ' + age.color + '">' + p120.map(buildCard).join('') + '</div>';
+    html += '<div class="age-label '+age.color+'">' +
+      '<span class="age-emoji">'+age.emoji+'</span>' +
+      age.label.replace('\n','<br>') +
+      '<button class="btn-review-age" onclick="buildReviewModal(\''+age.key+'\',\''+titleEsc+'\')">📋 review</button>' +
+    '</div>';
+    html += '<div class="price-cell '+age.color+'">'+p50.map(buildCard).join('')+'</div>';
+    html += '<div class="price-cell '+age.color+'">'+p120.map(buildCard).join('')+'</div>';
     html += '</div>';
   });
   body.innerHTML = html;
 }
 
 buildMatrix();
+
+function setMobilePrice(ageKey, price, btn) {
+  // Update tab buttons
+  var tabs = document.querySelectorAll('.mobile-tab[data-age="'+ageKey+'"]');
+  tabs.forEach(function(t){ t.classList.remove('active'); });
+  btn.classList.add('active');
+  // Show/hide cards
+  var cards = document.querySelectorAll('.mpcard[data-age="'+ageKey+'"]');
+  cards.forEach(function(c){
+    c.classList.toggle('visible', c.getAttribute('data-price') === price);
+  });
+}
+
+function buildMobile() {
+  var wrap = document.getElementById('mobile-wrap');
+  var html = '<div style="text-align:center;margin-bottom:14px">' +
+    '<div style="font-family:\'Baloo 2\',cursive;font-size:1.2rem;color:#4c1d95;font-weight:800">🎯 Encontre o presente ideal</div>' +
+    '<div style="font-size:0.82rem;color:var(--text-light)">Escolha a faixa etária e o valor</div>' +
+  '</div>';
+
+  ages.forEach(function(age) {
+    var titleEsc = age.title.replace(/'/g,"\\'");
+    var allCards = produtos.filter(function(p){ return p.age === age.key; });
+
+    html += '<div class="mobile-age-section">';
+    // Header
+    html += '<div class="mobile-age-header '+age.color+'">' +
+      '<div class="mobile-age-left">' +
+        '<span class="mobile-age-emoji">'+age.emoji+'</span>' +
+        '<span class="mobile-age-text">'+age.label.replace('\n',' ')+'</span>' +
+      '</div>' +
+      '<button class="btn-review-mobile" onclick="buildReviewModal(\''+age.key+'\',\''+titleEsc+'\')">📋 review completo</button>' +
+    '</div>';
+
+    // Price tabs
+    html += '<div class="mobile-price-tabs">' +
+      '<button class="mobile-tab active" data-age="'+age.key+'" onclick="setMobilePrice(\''+age.key+'\',\'50\',this)">💰 Até R$50</button>' +
+      '<button class="mobile-tab" data-age="'+age.key+'" onclick="setMobilePrice(\''+age.key+'\',\'120\',this)">💰 Até R$120</button>' +
+    '</div>';
+
+    // Cards
+    html += '<div class="mobile-cards">';
+    allCards.forEach(function(p) {
+      var visible = p.price === '50' ? ' visible' : '';
+      html += '<div class="mpcard'+visible+'" data-age="'+p.age+'" data-price="'+p.price+'">' +
+        '<div class="mpcard-emoji">'+p.e+'</div>' +
+        '<div class="mpcard-body">' +
+          '<div class="mpcard-name">'+p.n+'</div>' +
+          '<div class="mpcard-price">'+p.p+'</div>' +
+          '<span class="mpcard-badge">🔥 Mais vendido</span>' +
+          '<div class="mpcard-desc">'+p.desc+'</div>' +
+          '<a class="btn-buy" href="'+p.l+'" target="_blank" rel="noopener">Comprar agora ↗</a>' +
+        '</div>' +
+      '</div>';
+    });
+    html += '</div></div>';
+  });
+
+  wrap.innerHTML = html;
+}
+
+buildMobile();
 </script>
 </body>
 </html>
